@@ -1,0 +1,15 @@
+{
+  "name": "experiment-04-graphql-api",
+  "version": "1.0.0",
+  "description": "Experiment 04: Building a Basic GraphQL API with Express",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "express-graphql": "^0.12.0",
+    "graphql": "^15.8.0"
+  }
+}
