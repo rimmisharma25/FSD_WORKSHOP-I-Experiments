@@ -1,0 +1,4 @@
+git status
+git log --oneline
+git remote -v
+git ls-files | findstr /i ".env node_modules"
