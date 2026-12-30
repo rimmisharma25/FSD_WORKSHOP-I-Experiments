@@ -1,0 +1,15 @@
+{
+  "name": "experiment-11-docker",
+  "version": "1.0.0",
+  "description": "Experiment 11: Dockerizing a Node.js and MongoDB Application",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "mongoose": "^8.10.0"
+  }
+}
